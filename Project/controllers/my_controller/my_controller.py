@@ -10,13 +10,11 @@ TURN_SPEED = 0.62 * MAX_SPEED
 REVERSE_SPEED = -0.55 * MAX_SPEED
 HEADING_KP = 3.8
 MAX_HEADING_STEER = 0.35 * MAX_SPEED
-# Positive value nudges robot left if it naturally drifts right.
+
 HEADING_BIAS = 0.10
 GOAL_LEFT_OFFSET_RAD = 0.18
 WHEEL_RADIUS = 0.021
 
-# Hard-coded destination in local start frame:
-# X = forward along goal heading, Y = left offset from that line.
 GOAL_LOCAL_X = 3.40
 GOAL_LOCAL_Y = 0.15
 GOAL_TOL = 0.12
@@ -176,7 +174,6 @@ while robot.step(TIME_STEP) != -1:
     front_band = max(raw[1], raw[2], raw[3])
     obstacle_ahead = front_band > SENSOR_THRESHOLD
 
-    # Convert world odometry to local frame aligned with target heading.
     dx = pose_x
     dy = pose_y
     local_x = dx * math.cos(target_heading) + dy * math.sin(target_heading)
