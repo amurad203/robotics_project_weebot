@@ -1,0 +1,419 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/mobsya/thymio/protos/Thymio2.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Roughcast.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.5353634464753723 -0.4724576719484008 0.7001212240713093 4.480507323328058
+  position -0.4885007234651834 2.4916211965049975 5.638716065834352
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  translation 0.01 -0.03 0
+  floorSize 3.9 1.3
+  floorTileSize 0.25 0.25
+}
+Thymio2 {
+  hidden position_0_0 5.954671431842047
+  hidden position_0_1 5.95467127620457
+  hidden rotation_1 -0.5029874772571233 -0.5029874654415201 -0.7028564628224105 4.3668737129761865
+  hidden rotation_2 -0.5029874363994581 -0.5029874245838494 -0.7028565213006189 4.366873791259884
+  translation -1.75 0.3 0
+  rotation -0.0036764828601719085 -0.5603732041405591 -0.8282320662441308 0.015823680958591005
+  controller "demo-dead"
+  bodySlot [
+    Lidar {
+      fieldOfView 0.75
+      numberOfLayers 1
+      minRange 0.1
+      maxRange 0.3
+    }
+    Compass {
+    }
+  ]
+}
+WoodenBox {
+  translation -1.18 0.34 0.08
+  size 0.2 0.2 0.2
+}
+WoodenBox {
+  translation -1.4 -0.44 0.08
+  name "wooden box(1)"
+  size 0.2 0.2 0.2
+}
+WoodenBox {
+  translation 0.73 -0.53 0.08
+  name "wooden box(2)"
+  size 0.2 0.2 0.2
+}
+WoodenBox {
+  translation 0.79 0.18 0.08
+  name "wooden box(3)"
+  size 0.2 0.2 0.2
+}
+Solid {
+  translation 1.92 -0.03 0
+  children [
+    Shape {
+      appearance Roughcast {
+      }
+      geometry Box {
+        size 0.062 1.3 0.04
+      }
+    }
+  ]
+  name "wall(1)"
+  boundingObject Box {
+    size 0.062 1.3 0.04
+  }
+}
+Solid {
+  translation -1.92 -0.03 0
+  children [
+    Shape {
+      appearance Roughcast {
+      }
+      geometry Box {
+        size 0.062 1.3 0.04
+      }
+    }
+  ]
+  name "wall(2)"
+  boundingObject Box {
+    size 0.062 1.3 0.04
+  }
+}
+Solid {
+  translation 6.74634e-14 -0.029998 0
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance Roughcast {
+      }
+      geometry Box {
+        size 0.05 3.9 0.04
+      }
+    }
+  ]
+  name "wall(3)"
+  boundingObject Box {
+    size 0.05 3.9 0.04
+  }
+}
+Solid {
+  translation 0.11 -0.029999 0.01
+  rotation -0.018542502126296562 0.01854260212630803 0.9996561146320677 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance Roughcast {
+      }
+      geometry Box {
+        size 0.03 0.9 0.04
+      }
+    }
+  ]
+  name "wall(6)"
+  boundingObject Box {
+    size 0.03 0.9 0.04
+  }
+}
+Solid {
+  translation 1.6 -0.0200124 0.01
+  rotation -0.018542502126296562 0.01854260212630803 0.9996561146320677 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance Roughcast {
+      }
+      geometry Box {
+        size 0.03 0.5 0.04
+      }
+    }
+  ]
+  name "wall(14)"
+  boundingObject Box {
+    size 0.03 0.5 0.04
+  }
+}
+Solid {
+  translation 1.6 0.489988 0.01
+  rotation -0.018541092714536588 0.02215489129454491 0.9995826072279759 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance Roughcast {
+      }
+      geometry Box {
+        size 0.03 0.2 0.04
+      }
+    }
+  ]
+  name "wall(15)"
+  boundingObject Box {
+    size 0.03 0.2 0.04
+  }
+}
+Solid {
+  translation 1.6 -0.540012 0.01
+  rotation -0.018541092714536588 0.02215489129454491 0.9995826072279759 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance Roughcast {
+      }
+      geometry Box {
+        size 0.03 0.2 0.04
+      }
+    }
+  ]
+  name "wall(16)"
+  boundingObject Box {
+    size 0.03 0.2 0.04
+  }
+}
+Solid {
+  translation -0.174624 0.169999 0.00388155
+  rotation 2.659159999990479e-06 0.9999999999964195 -3.0002699999892574e-07 2.87979
+  children [
+    Shape {
+      appearance Roughcast {
+        colorOverride 0.333333 1 1
+        textureTransform TextureTransform {
+          scale 2.4 1
+        }
+      }
+      geometry Box {
+        size 0.3 0.2 0.04
+      }
+    }
+  ]
+  name "wall(8)"
+  boundingObject Box {
+    size 0.3 0.2 0.04
+  }
+}
+Solid {
+  translation -0.180211 -0.230001 0.023586
+  rotation 2.659159999990479e-06 0.9999999999964195 -3.0002699999892574e-07 2.87979
+  children [
+    Shape {
+      appearance Roughcast {
+      }
+      geometry Box {
+        size 0.3 0.2 0.04
+      }
+    }
+  ]
+  name "wall(13)"
+  boundingObject Box {
+    size 0.3 0.2 0.04
+  }
+}
+Solid {
+  translation 0.404776 0.169999 0.00371846
+  rotation -2.9535899993910592e-06 -0.9999999997938303 2.009019999585801e-05 -0.2618053071795865
+  children [
+    Shape {
+      appearance Roughcast {
+        colorOverride 0.333333 1 1
+        textureTransform TextureTransform {
+          scale 2.4 1
+        }
+      }
+      geometry Box {
+        size 0.3 0.2 0.04
+      }
+    }
+  ]
+  name "wall(9)"
+  boundingObject Box {
+    size 0.3 0.2 0.04
+  }
+}
+Solid {
+  translation 0.390693 -0.230001 -0.0131076
+  rotation -3.0264299993747986e-06 -0.9999999997934195 2.0099799995847774e-05 -0.2618053071795865
+  children [
+    Shape {
+      appearance Roughcast {
+      }
+      geometry Box {
+        size 0.3 0.2 0.04
+      }
+    }
+  ]
+  name "wall(11)"
+  boundingObject Box {
+    size 0.3 0.2 0.04
+  }
+}
+Solid {
+  translation 0.115 0.169989 0.042
+  rotation -0.012085199509987229 -0.7585549692432365 0.6514969735840656 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance Roughcast {
+        colorOverride 0 0 0.498039
+        textureTransform TextureTransform {
+          scale 2.4 1
+        }
+      }
+      geometry Box {
+        size 0.3 0.2 0.04
+      }
+    }
+  ]
+  name "wall(10)"
+  boundingObject Box {
+    size 0.3 0.2 0.04
+  }
+}
+Solid {
+  translation 0.110772 -0.230001 0.0274439
+  rotation -0.012085199509987229 -0.7585549692432365 0.6514969735840656 -5.307179586466759e-06
+  children [
+    Shape {
+      appearance Roughcast {
+      }
+      geometry Box {
+        size 0.3 0.2 0.04
+      }
+    }
+  ]
+  name "wall(12)"
+  boundingObject Box {
+    size 0.3 0.2 0.04
+  }
+}
+Solid {
+  translation 2.31407e-06 -0.659998 0
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance Roughcast {
+      }
+      geometry Box {
+        size 0.05 3.9 0.04
+      }
+    }
+  ]
+  name "wall(4)"
+  boundingObject Box {
+    size 0.05 3.9 0.04
+  }
+}
+Solid {
+  translation -2.35084e-06 0.610002 0
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance Roughcast {
+      }
+      geometry Box {
+        size 0.05 3.9 0.04
+      }
+    }
+  ]
+  name "wall(5)"
+  boundingObject Box {
+    size 0.05 3.9 0.04
+  }
+}
+Solid {
+  translation -0.54 -0.16 0.09753447808546276
+  rotation -0.09122275486625579 -0.5491215753658956 -0.8307490020832332 7.325131033991078e-17
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.3 0.3 0.3
+        metalness 0.5
+      }
+      geometry Cylinder {
+        height 0.2
+        radius 0.1
+      }
+    }
+  ]
+  name "oil barrel"
+  boundingObject Cylinder {
+    height 0.2
+    radius 0.1
+  }
+  physics Physics {
+  }
+}
+Solid {
+  translation 1.38 -0.17 0.09753447808546276
+  rotation 0.27192036169361794 0.6929373772271231 -0.6677552756347251 1.0026476872281615e-16
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.3 0.3 0.3
+        metalness 0.5
+      }
+      geometry Cylinder {
+        height 0.2
+        radius 0.1
+      }
+    }
+  ]
+  name "oil barrel(1)"
+  boundingObject Cylinder {
+    height 0.2
+    radius 0.1
+  }
+  physics Physics {
+  }
+}
+Solid {
+  translation 1.22 0.37 0.09753447808546276
+  rotation -0.06688722550411637 0.08896886479283803 -0.9937860132653484 2.7139322262598934e-16
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.3 0.3 0.3
+        metalness 0.5
+      }
+      geometry Cylinder {
+        height 0.2
+        radius 0.1
+      }
+    }
+  ]
+  name "oil barrel(2)"
+  boundingObject Cylinder {
+    height 0.2
+    radius 0.1
+  }
+  physics Physics {
+  }
+}
+Solid {
+  translation -0.62 0.2 0.09753447808546276
+  rotation 0.124780606586364 -0.11607711063872618 -0.98537094771751 2.3891009457664054e-16
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.3 0.3 0.3
+        metalness 0.5
+      }
+      geometry Cylinder {
+        height 0.2
+        radius 0.1
+      }
+    }
+  ]
+  name "oil barrel(3)"
+  boundingObject Cylinder {
+    height 0.2
+    radius 0.1
+  }
+  physics Physics {
+  }
+}
